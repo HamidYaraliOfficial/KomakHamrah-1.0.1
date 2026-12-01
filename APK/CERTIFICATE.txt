@@ -1,0 +1,26 @@
+KomakHamrah (کمک‌همراه) — Release signing certificate / گواهی امضای نسخهٔ انتشار
+==============================================================================
+File / فایل           : komakhamrah-1.0.1-release.apk
+Package / بستهٔ برنامه : com.hamidyarali.komakhamrah
+Version / نسخه        : 1.0.1  (versionCode 10001)
+minSdk / targetSdk    : 24 (Android 7.0) / 34
+Permissions / مجوزها   : none / هیچ
+
+Certificate owner     : CN=Hamid Yarali, OU=KomakHamrah, O=Hamid Yarali
+Issuer                : self-signed (same as owner)
+Serial number         : 9e95324e8af8d522
+Valid                 : 2026-11-28  →  2057-01-09
+Algorithm             : RSA 4096-bit, SHA384withRSA
+Signature schemes     : v1 + v2 + v3
+SHA-1  fingerprint    : 8A:9E:B8:F9:0E:00:73:BF:73:D7:4C:DC:B9:D0:6C:C7:26:B4:2B:7D
+SHA-256 fingerprint   : 58:95:2D:B4:E3:65:5C:67:A7:B9:D3:25:30:B5:D9:8A:62:F9:8D:89:92:63:B4:C7:22:07:32:BD:A7:D6:6A:9D
+
+APK SHA-256 (file)    : 93bea18d01ea5fd1f9523e21debd93570710904fd014b0a2e0aa1ba2e541f50f
+
+Verify yourself / راستی‌آزمایی:
+  sha256sum -c komakhamrah-1.0.1-release.apk.sha256
+  keytool -printcert -jarfile komakhamrah-1.0.1-release.apk
+  (if the Android SDK is installed)  apksigner verify --verbose --print-certs komakhamrah-1.0.1-release.apk
+
+یادآوری مهم: همین کلید باید برای همهٔ به‌روزرسانی‌های بعدی استفاده شود. اگر فایل کلید یا رمز آن را گم کنید،
+دیگر نمی‌توانید نسخهٔ جدید را روی همان برنامه در بازار منتشر کنید. (جزئیات: Keystore/KEYSTORE_INFO.txt)
